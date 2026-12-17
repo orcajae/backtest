@@ -207,7 +207,7 @@
     .js .tradeoff .bp__bar { transition: width 600ms cubic-bezier(.2,.8,.2,1); }
   }
 </style>
-<link rel="stylesheet" href="/backtest/assets/jk.css"><style>:root{--p-bg:#eceee8;--p-surface:#f6f7f2;--p-ink:#141c18;--p-muted:#5d655f;--p-accent:#17643f;--p-accent-ink:#fff;--p-action:#17643f;--p-action-ink:#fff;--p-inv-bg:#0e3326;--p-inv-surface:#163f30;--p-inv-ink:#eef3ee;--p-inv-muted:#b3c2b8;--p-inv-accent:#93d6ab;--p-inv-accent-ink:#0e3326;--p-inv-action:#f6f7f2;--p-inv-action-ink:#141c18;--nav:0px}::placeholder{color:#5d655f;opacity:1}main>.hero.ground-inverse{padding-top:64px;padding-bottom:72px;height:auto;min-height:0}main>.hero.ground-inverse>.wrap{height:auto}:root{--container:1136px;--display-weight:500}.hero.ground-inverse .tradeoff,.hero.ground-inverse .rep{--bg:var(--p-bg);--surface:var(--p-surface);--ink:var(--p-ink);--muted:var(--p-muted);--accent:var(--p-accent);--line:color-mix(in oklab,var(--p-ink) 11%,transparent);color:var(--p-ink);background:#fafbf7}</style></head>
+<link rel="stylesheet" href="/backtest/assets/jk.css"><style>:root{--p-bg:#eceee8;--p-surface:#f6f7f2;--p-ink:#141c18;--p-muted:#5d655f;--p-accent:#17643f;--p-accent-ink:#fff;--p-action:#17643f;--p-action-ink:#fff;--p-inv-bg:#0e3326;--p-inv-surface:#163f30;--p-inv-ink:#eef3ee;--p-inv-muted:#b3c2b8;--p-inv-accent:#93d6ab;--p-inv-accent-ink:#0e3326;--p-inv-action:#f6f7f2;--p-inv-action-ink:#141c18;--nav:0px}.m-arrow .m-arrow__stem{opacity:1;transform:none}::placeholder{color:#5d655f;opacity:1}main>.hero.ground-inverse{padding-top:64px;padding-bottom:72px;height:auto;min-height:0}main>.hero.ground-inverse>.wrap{height:auto}:root{--container:1136px;--display-weight:500}.hero.ground-inverse .tradeoff,.hero.ground-inverse .rep{--bg:var(--p-bg);--surface:var(--p-surface);--ink:var(--p-ink);--muted:var(--p-muted);--accent:var(--p-accent);--line:color-mix(in oklab,var(--p-ink) 11%,transparent);color:var(--p-ink);background:#fafbf7}</style></head>
 <body>
 <!-- type: service
      deal: hero split, nav nav-centre, close close-type (dealt close-photo; re-dealt: no photographs),
@@ -319,12 +319,13 @@
       <div class="span-6">
         <div class="section-head">
           <h2 id="prices-h">Prices</h2>
-          <p>You pay after I confirm your rules can be tested. My first 5 paid reports carry a full refund if you are not satisfied.</p>
+          <p>You pay after I confirm your rules can be tested. After the 3 free runs, my first 5 paid reports carry a full refund if you are not satisfied.</p>
         </div>
         <ul class="rows">
+          <li><span class="rows__name">First 3 requests<small>Results shown on Instagram only with your consent, without your name or settings</small></span><span class="rows__value">Free</span></li>
           <li><span class="rows__name">Quick backtest<small>7 of the 10 checks. 1 strategy, up to 10 years, costs included. First finding in 48 hours, full report in 5 days, counted on business days from payment</small></span><span class="rows__value">$99</span></li>
           <li><span class="rows__name">Stress test<small>All 10 checks: adds other settings, split periods, walk-forward, a luck check and market regimes. 7 business days from payment, Quick fee credited</small></span><span class="rows__value">$349</span></li>
-          <li><span class="rows__name">Full audit<small>Your whole testing process, written findings, through VALID</small></span><span class="rows__value">From $1,100</span></li>
+          <li><span class="rows__name">VALID review (funds)<small>Your whole testing process, written findings, through VALID</small></span><span class="rows__value">From $1,100</span></li>
         </ul>
         <p class="prices__cta"><a class="link" href="#request">Choose a package</a></p>
       </div>
@@ -347,7 +348,7 @@
       <div class="span-5">
         <div class="section-head">
           <h2 id="request-h">Send your strategy</h2>
-          <p>I reply within 2 days with questions or a quote.</p>
+          <p>I reply within 2 business days (KST) with questions or a quote.</p>
         </div>
         <div class="faq">
           <div class="faq__item"><h3>Is the report financial advice?</h3><p>No. The report shows how your rules behaved on past prices. It never says what to buy or when.</p></div>
@@ -372,7 +373,7 @@
             <input id="f-market" name="market" type="text" autocomplete="off" aria-describedby="f-market-err" placeholder="SPY daily, 2010 to now…">
             <p class="field__error" id="f-market-err" hidden>Write the market you trade.</p></div>
           <div class="field"><label for="f-plan">Package</label>
-            <select id="f-plan" name="package"><option>Not sure yet</option><option>Quick backtest, $99</option><option>Stress test, $349</option><option>Full audit</option></select></div>
+            <select id="f-plan" name="package"><option>Not sure yet</option><option>Quick backtest, $99</option><option>Stress test, $349</option><option>VALID review (funds)</option></select></div>
           <div class="field field--full"><label for="f-source">Where you found me <span class="field__opt">(optional)</span></label>
             <input id="f-source" name="source" type="text" autocomplete="off" placeholder="Instagram reel about…"></div>
           <div class="field field--full"><label for="f-rules">Your rules</label>
@@ -398,5 +399,5 @@
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
-<script>(function(){var t=document.querySelector('.sitetop'),b=t&&t.querySelector('.sitemenu');if(!b)return;b.addEventListener('click',function(){var o=t.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});})();</script></body>
+<script>(function(){var t=document.querySelector('.sitetop'),b=t&&t.querySelector('.sitemenu');if(!b)return;function set(o,back){t.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');if(!o&&back)b.focus()}b.addEventListener('click',function(){set(!t.classList.contains('open'))});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&t.classList.contains('open'))set(false,true)});document.addEventListener('click',function(e){if(t.classList.contains('open')&&!t.contains(e.target))set(false)});t.querySelectorAll('.sitenav a').forEach(function(a){a.addEventListener('click',function(){set(false)})});})();</script></body>
 </html>
